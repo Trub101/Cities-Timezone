@@ -1,0 +1,151 @@
+.about {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-card {
+  background: var(--bg-secondary);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 4px 20px var(--card-shadow);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card h1 {
+  text-align: center;
+  color: var(--text-primary);
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  transition: color 0.3s ease;
+}
+
+.about-section {
+  margin-bottom: 35px;
+}
+
+.about-section h2 {
+  color: var(--accent-color);
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent-color);
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.about-section p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.about-section ul,
+.about-section ol {
+  color: var(--text-secondary);
+  line-height: 2;
+  padding-left: 25px;
+  transition: color 0.3s ease;
+}
+
+.about-section li {
+  margin-bottom: 8px;
+}
+
+.credits {
+  background: var(--credits-bg);
+  padding: 25px;
+  border-radius: 12px;
+  transition: background 0.3s ease;
+}
+
+.api-credit {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 20px 0;
+  padding: 15px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  border-left: 4px solid var(--accent-color);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.api-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.api-link {
+  color: var(--accent-color);
+  text-decoration: none;
+  word-break: break-word;
+  transition: color 0.3s ease;
+}
+
+.api-link:hover {
+  text-decoration: underline;
+}
+
+.api-description {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-top: 10px;
+  transition: color 0.3s ease;
+}
+
+.tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.badge {
+  background: var(--card-bg);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-card {
+    padding: 30px 20px;
+  }
+
+  .about-card h1 {
+    font-size: 1.8rem;
+  }
+
+  .about-section h2 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about {
+    padding: 15px;
+  }
+
+  .about-card {
+    padding: 20px 15px;
+  }
+
+  .about-card h1 {
+    font-size: 1.5rem;
+  }
+
+  .credits {
+    padding: 15px;
+  }
+
+  .tech-badges {
+    justify-content: center;
+  }
+}
